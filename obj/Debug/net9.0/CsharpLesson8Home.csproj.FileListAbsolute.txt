@@ -12,3 +12,4 @@ D:\2025-2026\Softclub\KursiCsharp\Mohiavval\CsharpLesson8Home\obj\Debug\net9.0\r
 D:\2025-2026\Softclub\KursiCsharp\Mohiavval\CsharpLesson8Home\obj\Debug\net9.0\CsharpLesson8Home.pdb
 D:\2025-2026\Softclub\KursiCsharp\Mohiavval\CsharpLesson8Home\obj\Debug\net9.0\CsharpLesson8Home.genruntimeconfig.cache
 D:\2025-2026\Softclub\KursiCsharp\Mohiavval\CsharpLesson8Home\obj\Debug\net9.0\ref\CsharpLesson8Home.dll
+D:\2025-2026\Softclub\KursiCsharp\Mohiavval\CsharpLesson8Home\obj\Debug\net9.0\CsharpLesson8Home.sourcelink.json
