@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CsharpLesson8Home")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38242314ee4ff47a3ef6bbc66154f585e64b2806")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43ad8d47645056176b433fa77fc45ec99ee0094d")]
 [assembly: System.Reflection.AssemblyProductAttribute("CsharpLesson8Home")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CsharpLesson8Home")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
